@@ -1,10 +1,4 @@
 # Praxis - AI Chatbot Platform
-
-<p align="center">
-  <img alt="Praxis AI Chatbot" src="app/(chat)/opengraph-image.png">
-  <h1 align="center">Praxis</h1>
-</p>
-
 <p align="center">
   Praxis is a powerful, open-source AI chatbot platform built with Next.js and the AI SDK. 
   It features Model Hub management, provider configuration, and support for multiple AI model providers.
